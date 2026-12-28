@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Edit portfolio</title>
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<style>
+  body { font-size: 1rem; }
+  .top { position: sticky; top: 0; z-index: 5; background: var(--yellow); padding: .8rem 1.25rem; display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: center; }
+  .top h1 { font-size: 1.35rem; font-weight: 800; letter-spacing: -.02em; margin-right: auto; }
+  .btn { min-height: 2.5rem; padding: .4rem .9rem; }
+  .split { display: grid; grid-template-columns: minmax(22rem, 34rem) minmax(0, 1fr); }
+  form { padding: 1.25rem; min-width: 0; }
+  #view { position: sticky; top: 4.1rem; height: calc(100vh - 4.1rem); width: 100%; border: 0; border-left: 1px solid var(--line); }
+  details { border-top: 2px solid var(--ink); }
+  details details { border-top: 1px solid var(--line); }
+  summary { padding: .9rem 0; font-weight: 700; font-size: 1.15rem; cursor: pointer; }
+  details details summary { font-size: 1rem; padding: .7rem 0; }
+  .fields { padding: 0 0 1.25rem; display: grid; gap: .9rem; }
+  .fields label, #publish label { display: grid; gap: .25rem; font-weight: 600; font-size: .95rem; }
+  .fields small, #publish small { font-weight: 400; color: var(--quiet); line-height: 1.4; }
+  input:not([type=file]), textarea, select { width: 100%; border: 1.5px solid #7E9BA3; border-radius: 3px; padding: .5rem .65rem; background: #fff; font-weight: 400; min-height: 2.6rem; }
+  textarea { resize: vertical; line-height: 1.5; }
+  .tools { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .thumb { max-width: 9rem; border-radius: 3px; }
+  dialog { border: 0; border-radius: 3px; padding: 1.75rem; width: min(34rem, calc(100vw - 2rem)); color: var(--ink); }
+  dialog::backdrop { background: rgb(11 42 51 / .6); }
+  dialog h2 { font-size: 1.6rem; margin-bottom: .75rem; }
+  #publish form, #publish { gap: 1rem; } #publish form { padding: 0; display: grid; }
+  #publish ol { margin: 0; padding-left: 1.25rem; line-height: 1.5; }
+  #status { font-weight: 600; }
+  .bad { color: var(--stop); }
+  @media (max-width: 900px) { .split { grid-template-columns: minmax(0, 1fr); } #view { position: static; height: 80vh; border: 0; border-top: 2px solid var(--ink); } }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>Edit portfolio</h1>
+  <span id="status" role="status">Loading</span>
+  <button class="btn" id="download">Download files</button>
+  <button class="btn solid" id="open">Publish</button>
+</div>
+<div class="split"><form id="form" onsubmit="return false"></form><iframe id="view" title="Preview of your site"></iframe></div>
+
+<dialog id="publish" aria-labelledby="pt">
+  <form id="pform">
+    <h2 id="pt">Publish to GitHub</h2>
+    <label>Repository <input id="repo" name="username" autocomplete="username" required pattern="[\w.\-]+/[\w.\-]+"></label>
+    <label>GitHub access token <input id="token" type="password" name="password" autocomplete="current-password" required>
+      <small>It goes only to GitHub and is forgotten when you close this page. Your browser's password manager can remember it.</small></label>
+    <details><summary>How to get a token (one time)</summary>
+      <ol>
+        <li>On GitHub, open Settings, Developer settings, Personal access tokens, Fine-grained tokens.</li>
+        <li>Generate a new token. Under Repository access, pick "Only select repositories" and choose alex-fisch.github.io.</li>
+        <li>Under Permissions, set Contents to "Read and write".</li>
+        <li>Generate it, copy it, and paste it above.</li>
+      </ol></details>
+    <p id="pmsg" role="alert"></p>
+    <div class="tools"><button class="btn solid" id="go">Publish changes</button><button class="btn" type="button" id="cancel">Cancel</button></div>
+  </form>
+</dialog>
+<script src="js/demos.js"></script>
+<script src="js/edit.js"></script>
+</body>
+</html>

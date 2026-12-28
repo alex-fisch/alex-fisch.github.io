@@ -1,0 +1,136 @@
+{
+  "site": {
+    "name": "Alexander Fischer",
+    "headline": "I build software people work in and machines that move.",
+    "intro": "Computer science graduate from Montana State University, founder of DialLinePlus, and lifelong tinkerer. Based in the Denver area.",
+    "photo": "images/headshot.jpg",
+    "email": "alexfischerbiz@gmail.com",
+    "github": "https://github.com/alex-fisch",
+    "linkedin": "https://www.linkedin.com/in/alex-fischer-7215b11b8/",
+    "resume": ""
+  },
+  "business": {
+    "name": "DialLinePlus",
+    "tagline": "The CRM and dialer I founded, built and run for life insurance agents.",
+    "body": "I worked the phones in life insurance and saw agents using tools that didn't fit how they sell. So I started Fischer Sales Solutions LLC and built the software I wanted: one place to call leads, text them, and track every policy and commission. I learned JavaScript and AWS while building it.",
+    "points": [
+      "Dials several leads at once and connects the first person who answers",
+      "Slows itself down to stay under the FTC's 3% limit on abandoned calls",
+      "Stops texting the moment someone replies STOP",
+      "Tracks policies, commissions, team overrides and chargebacks",
+      "Has an automated test suite covering dialing, texting, billing and compliance"
+    ],
+    "stack": ["JavaScript", "Node.js", "Express", "SQLite", "AWS", "Twilio", "Stripe"],
+    "link": "https://crm.diallineplus.com",
+    "linkLabel": "Visit DialLinePlus",
+    "app": "demo/index.html",
+    "appImage": "images/diallineplus.jpg",
+    "demo": "dialer"
+  },
+  "projects": [
+    {
+      "title": "Life-size BB-8 robot",
+      "kind": "Hardware",
+      "summary": "A full-scale rolling droid from Star Wars, engineered and built from scratch.",
+      "details": "The shell rolls while everything inside stays upright. A plywood disc rides on deodorant rollers used as bearings, and motorized wheels push against the inside of the shell to drive it. A center column carries magnets on a servo, so the head on the outside follows along and can turn. It runs on an Arduino and drives from my phone over Bluetooth.",
+      "skills": ["Arduino", "Electronics", "Mechanical design"],
+      "link": "",
+      "linkLabel": "",
+      "image": "",
+      "imageAlt": "",
+      "demo": "sphere"
+    },
+    {
+      "title": "CatScript compiler",
+      "kind": "Software",
+      "summary": "My senior capstone: a compiler for a small, statically typed language.",
+      "details": "I was the software engineer on a two-person team and wrote the tokenizer, the recursive descent parser, the evaluator and the JVM bytecode generator. That was about 150 hours of work, driven by tests. The demo is a small JavaScript version of the language, so you can try it here.",
+      "skills": ["Java", "Compilers", "Test-driven development"],
+      "link": "https://github.com/alex-fisch/csci-468-spring2023-private",
+      "linkLabel": "See the code",
+      "image": "",
+      "imageAlt": "",
+      "demo": "compiler"
+    },
+    {
+      "title": "Pi-hole DNS sinkhole",
+      "kind": "Networking",
+      "summary": "Network-wide ad blocking for my home, running on a Raspberry Pi.",
+      "details": "Every device on my network asks the Raspberry Pi where to find a site. If the address belongs to an ad or tracking domain, the Pi gives no real answer and the ad never loads. Nothing has to be installed on the phones, TVs or laptops themselves.",
+      "skills": ["Linux", "Networking", "Raspberry Pi"],
+      "link": "",
+      "linkLabel": "",
+      "image": "",
+      "imageAlt": "",
+      "demo": "pihole"
+    },
+    {
+      "title": "Team-built rover",
+      "kind": "Hardware",
+      "summary": "A rover designed, built and programmed with a team in EGEN 310 at Montana State.",
+      "details": "EGEN 310 is Montana State's multidisciplinary engineering design course. Our team took the rover from an idea to a working vehicle, covering both the build and the programming.",
+      "skills": ["Electronics", "Mechanical design"],
+      "link": "",
+      "linkLabel": "",
+      "image": "",
+      "imageAlt": "",
+      "demo": "rover"
+    },
+    {
+      "title": "Water level monitor",
+      "kind": "Hardware",
+      "summary": "A sensor that watches a water level and triggers when it reaches a set point.",
+      "details": "I designed and built this in EGEN 310R at Montana State. It monitors the water level and trips a trigger when the water crosses the line.",
+      "skills": ["Electronics", "Mechanical design"],
+      "link": "",
+      "linkLabel": "",
+      "image": "",
+      "imageAlt": "",
+      "demo": "water"
+    },
+    {
+      "title": "3D printing and CAD",
+      "kind": "Hardware",
+      "summary": "Parts and gadgets I model in CAD and print at home, mostly for fun.",
+      "details": "When I want something that doesn't exist, I model it and print it. I'd love to rebuild the BB-8 next, this time 3D printed and running on a Raspberry Pi.",
+      "skills": ["CAD", "3D printing", "Mechanical design"],
+      "link": "",
+      "linkLabel": "",
+      "image": "",
+      "imageAlt": "",
+      "demo": "printer"
+    },
+    {
+      "title": "Python projects",
+      "kind": "Software",
+      "summary": "Networking and data work with socket, NumPy, Pandas and Matplotlib.",
+      "details": "One example is a client and server that send an image over a raw TCP socket, read 1,024 bytes at a time. Others use NumPy, Pandas and Matplotlib to work with data.",
+      "skills": ["Python", "Networking", "NumPy", "Pandas", "Matplotlib"],
+      "link": "https://github.com/alex-fisch/Python-Wireshark-Image-capture",
+      "linkLabel": "See the code",
+      "image": "",
+      "imageAlt": "",
+      "demo": "packets"
+    }
+  ],
+  "skills": [
+    { "group": "Languages", "items": ["JavaScript", "Python", "Java", "C++", "Bash"] },
+    { "group": "Software", "items": ["Node.js", "Compilers", "Test-driven development", "NumPy", "Pandas", "Matplotlib", "Git"] },
+    { "group": "Systems and networks", "items": ["Linux", "Windows", "Networking", "AWS", "Troubleshooting"] },
+    { "group": "Hardware", "items": ["Arduino", "Raspberry Pi", "Electronics", "CAD", "3D printing", "Mechanical design", "Drones"] }
+  ],
+  "education": {
+    "degree": "B.S. in Computer Science",
+    "school": "Montana State University, Bozeman",
+    "dates": "2019 to 2024",
+    "courses": ["Compilers", "Computer Security", "Computer Networks", "Computer Systems", "Software Engineering", "Systems Administration", "Embedded Systems: Robotics", "Multidisciplinary Engineering Design"],
+    "certification": "Currently studying for CompTIA Security+"
+  },
+  "experience": [
+    { "role": "Founder and developer", "place": "Fischer Sales Solutions LLC", "dates": "2026 to now", "note": "Built DialLinePlus and run it on AWS." },
+    { "role": "Sales manager", "place": "Ion Solar, SunPower and Purelight Power", "dates": "2024 to 2026", "note": "Led a team of about 20 reps that closed 70 to 100 deals a month. Flew DJI and custom FPV drones to capture solar sites." },
+    { "role": "Sales intern", "place": "Aruza Marketing", "dates": "2024", "note": "" },
+    { "role": "Resident advisor", "place": "Montana State University", "dates": "2020 to 2021", "note": "" }
+  ],
+  "hobbies": ["3D printing", "skiing", "rock climbing"]
+}
